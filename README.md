@@ -1,4 +1,4 @@
-# Hi, I'm John Hel Gumban 👋
+# Hi, I'm John Henry Gumbao 👋
 
 Senior full-stack developer, 10+ years building production web apps with **React, Next.js, TypeScript and Node.js**, and more recently **Python** tooling for audio/video processing and automation. I've worked with teams across the UK, Netherlands and Australia on healthcare, fintech and brand projects.
 
